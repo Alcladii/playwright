@@ -10,5 +10,9 @@
   "devDependencies": {
     "@playwright/test": "^1.55.0",
     "@types/node": "^24.3.0"
+  },
+  "dependencies": {
+    "mailslurp-client": "^16.0.0",
+    "otpauth": "^9.4.1"
   }
 }
